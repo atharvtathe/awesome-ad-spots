@@ -10,7 +10,7 @@
 
 - [Budget Picks (under $100)](#budget-picks-under-100)
 - [Communities & Platforms](#communities--platforms) (14)
-- [Free Tools & Web Apps](#free-tools--web-apps) (13)
+- [Free Tools & Web Apps](#free-tools--web-apps) (14)
 - [Design Sites](#design-sites) (4)
 - [Open Source & Framework Docs](#open-source--framework-docs) (26)
 - [Tech Blogs & Publications](#tech-blogs--publications) (19)
@@ -29,6 +29,7 @@ The cheapest published website placements in this list, to test a channel before
 | Site                                                           | What you get                         | Price          |
 | -------------------------------------------------------------- | ------------------------------------ | -------------- |
 | [Laravel Modules](https://laravelmodules.com/become-a-sponsor) | Logo and link on every page          | $20/mo         |
+| [BuildItOmi](https://sponsor.builditomi.com/ads) | Self-serve sponsored card on AI tool pages | $20 CPM |
 | [DEV Community](https://pro.dev.to/pricing)                    | Self-serve native "Billboards"       | $25 CPM        |
 | [Programiz](https://www.programiz.com/advertise)               | Banners on coding tutorials          | From $0.60 CPM |
 | [InstantGradient](https://instantgradient.com/advertise)       | Exclusive sponsor card in the editor | $29/mo         |
@@ -80,6 +81,7 @@ People open these to get a job done, often every day, so your ad sits right next
 | [PocketWebTools](https://pocketweb.tools/sponsor)                                   | People using free AI voice, video, transcription and image tools | Header sponsor card on one tool group (one sponsor per group)                                           | Image tools $100/mo; voice tools $500/mo                | 14.4K visits/mo                            | Nov 2026 |
 | [SQLZoo](https://sqlzoo.net/static/adsales.html)                                    | People learning SQL, incl. university courses                    | Header text banner on every tutorial page (single countries can be bought)                              | On request                                              | 140K uniques/mo, 611K pageviews/mo         | Nov 2026 |
 | [MaterialUI.co](https://materialui.co/blog/advertise-with-us)                       | Web designers and developers using color palette tools           | Text link or 160x600 skyscraper in the navigation on every page, sponsored post                         | Text link $250/mo; skyscraper $500/mo                   | 140K+ pageviews/mo                         | Nov 2026 |
+| [BuildItOmi](https://sponsor.builditomi.com/ads) | People who build with AI | One card marked "Sponsored" in the API console, on the dashboard, on the start pages of three AI apps, and in docs, help and news (self-serve) | $20 per 1,000 views, $10 minimum | 1,475 accounts | Jan 2027 |
 
 ## Design Sites
 
